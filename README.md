@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**145 active deals** of 148 listed
+**144 active deals** of 148 listed
 
-_Last updated: Nov 28, 2026 05:07 PST_
+_Last updated: Nov 29, 2026 08:55 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -75,7 +75,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Whizlabs](https://www.whizlabs.com/black-friday/) | Up to 60% off Premium and Elite plans | — | Nov 28 (11:59 PM IST) | Cloud | Cloud and IT certification prep with practice tests and hands-on labs. No code. |
 | [13Cubed](https://training.13cubed.com/) | $100 off all courses | `BLACKFRIDAY2026` | Nov 30 | Blue | DFIR and memory forensics courses by Richard Davis. |
 | [Blu Raven](https://academy.bluraven.io/courses) | Up to 40% off Courses | — | Nov 30 | Blue | Detection engineering and threat hunting courses, KQL-heavy. |
 | [Blue Cape Security](https://bluecapesecurity.com/training-tracks/) 💖 | $700 off HERO bundle | — | Nov 30 | Blue | Incident response training and certification. |
@@ -129,6 +128,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [AppSec.training](https://appsec.training) | 50% off | `blackfriday` | Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
 | [OffSec](https://portal.offsec.com/checkout/?view=learn-one) 💖 | $550 off Learn One Courses | — | Jan 4, 2027 | Red / Blue / AI | Learn One is a year of access to one course with 2 exam attempts. [OffSec Promo Page](https://learn.offsec.com/level-20-promo). |
 | [Antisyphon Training](https://www.antisyphontraining.com/events/category/pay-forward-what-you-can/list/) 💖 | Not a black Friday Sale, but pay what you can on select courses year round | — | Ongoing | Red/Blue/AI | Live courses from the Black Hills InfoSec and others. Pay what you can on select classes, year-round. |
+| ~~[Whizlabs](https://www.whizlabs.com/black-friday/)~~ | ~~Up to 60% off Premium and Elite plans~~ | — | Ended Nov 28 | Cloud | Cloud and IT certification prep with practice tests and hands-on labs. No code. |
 
 ## Practical Labs
 
