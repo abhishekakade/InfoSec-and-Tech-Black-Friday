@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**140 active deals** of 148 listed
+**77 active deals** of 148 listed
 
-_Last updated: Nov 30, 2026 13:22 PST_
+_Last updated: Dec 1, 2026 21:44 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,14 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [AdverseMonitor](https://adversemonitor.com/black-friday) | 40%–60% off the first year of any yearly plan (MSSP plans from $234 for the first year) | — | Nov 30 (6:59 PM ET (23:59:59 UTC)) | Blue | Threat intelligence platform aimed at MSSPs. Discount applied automatically at checkout, no code. 14-day free trial, no card required. |
-| [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | ~20% off licenses and bundles. | `LIFETIME` | Nov 30 | Red | AI-assisted exploit-development framework with 46,000+ exploits, zero-days and debugger integration. Prices in EUR. · via [@epgh123](https://github.com/epgh123) |
-| [Exploit Pack - Control Pack](https://www.exploitpack.com/products/control-pack) | 20% off (€1,200 → €960) plus Lifetime licence | `LIFETIME` | Nov 30 | Red | Cross-platform C2 for stealthy post-exploitation and AI-assisted red-team operations. Prices in EUR. · via [@epgh123](https://github.com/epgh123) |
-| [Exploit Pack - Kernel Pack](https://www.exploitpack.com/products/kernel-pack) | 20% off (€1,200 → €960) plus Lifetime licence | `LIFETIME` | Nov 30 | Red | Kernel exploitation and C2 with 100+ LPE exploits, Ring-0 control and Data-Only Gadget tooling. Prices in EUR. · via [@epgh123](https://github.com/epgh123) |
-| [Exploit Pack - Ultimate Pack + AI](https://www.exploitpack.com/products/ultimate-pack-discount) | Black Friday bundle €4,000 | — | Nov 30 | Red | All-in-one offensive-security suite combining Exploit Pack, Control Pack and Kernel Pack with integrated AI. · via [@epgh123](https://github.com/epgh123) |
-| [Noviscan](https://secufor.net/black-week/) | 30-day free trial of Noviscan® Premium, then €9.90 a month | `BLACKFRIDAY26` | Nov 23 – Nov 30 | Blue | Face recognition for your IP cameras. Faces are analysed on your computer, and Noviscan warns you when a face it does not know shows up. Windows, macOS or Linux. New Premium subscribers, once per account, monthly plan. A card is asked at sign-up; nothing is charged during the trial. Cancel before it ends to pay nothing. · via [@ludovic767](https://github.com/ludovic767) |
-| [OffSeq Mirage](https://mirage.offseq.com/pricing) | 50% off the first 3 months of any plan | `BFCM2026` | Nov 30 | Blue | Real-time honeypot threat intelligence with attacker attribution and STIX/MISP exports. Free plan (1 honeypot) plus the free CC BY 4.0 Mirage Feed. · via [@thistehneisen](https://github.com/thistehneisen) |
-| [OSINTverse](https://osintverse.com/pricing) | 10% off any credit top-up (wallet credited the full amount) | `BLACKFRIDAY10` | Nov 30 (23:59 UTC) | Blue | OSINT investigation platform: search an email, username, phone, domain, name, IP, image or crypto wallet across 17 sources from one box, keep results in cases, map them in a team graph, or run it from the API and MCP server. Pay per lookup, no subscription. |
 | [DarkWebSonar](https://darkwebsonar.io/pricing) | 3 months free on any yearly plan (12 months for the price of 9) | `CYBERSALE26` | Nov 28 – Dec 1 (23:59 UTC) | Blue | Dark web monitoring and threat intelligence: alerts when your company, domains or emails show up in breaches, stealer logs or ransomware leak sites; tracks thousands of threat actors, with API and MCP access on Pro. Starter $490 → $441/yr, Growth $990 → $891/yr, Pro $1,990 → $1,791/yr. · via [@DarkWebSonar](https://github.com/DarkWebSonar) |
 | [Doppelgänger ATLAS](https://store.physicalexploit.com/products/atlas) | 50% off the ATLAS license for one year ($39 → $19.50 for one device, $69 → $34.50 for two) | — | Nov 27 – Dec 1 (11:59 PM ET) | Red / Physical | Android app for authorized physical security assessments: RFID card work with a Proxmark or Chameleon Ultra, Doppelgänger reader capture, an operational map and evidence capture. Applies at checkout, no code. [Documentation](https://atlas.mwgroup.io/). · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | [Guard by OffSeq](https://guard.report/monitoring) | 50% off the full report and the first month of monitoring | — | Dec 1 | Blue | Website security and NIS2/GDPR compliance scanning with continuous monitoring. Free scan, results in minutes. · via [@thistehneisen](https://github.com/thistehneisen) |
@@ -70,38 +62,19 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [Vulnsy](https://www.vulnsy.com/) | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | Red |  |
 | [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html) | 100% OFF Basic plan for 5 months | `CyberMonday2026` | Nov 24 – Jan 30, 2027 | Blue / Security | via [@greenspark0](https://github.com/greenspark0) |
 | ~~[Tenable Nessus](https://www.tenable.com/products/nessus)~~ | ~~35% off Tenable Nessus Professional~~ | ~~`takehalf`~~ | Ended Nov 27 |  | Vulnerability scanning solution for SMB and consultants · via [@ashu2188](https://github.com/ashu2188) |
+| ~~[AdverseMonitor](https://adversemonitor.com/black-friday)~~ | ~~40%–60% off the first year of any yearly plan (MSSP plans from $234 for the first year)~~ | — | Ended Nov 30 | Blue | Threat intelligence platform aimed at MSSPs. Discount applied automatically at checkout, no code. 14-day free trial, no card required. |
+| ~~[Exploit Pack](https://www.exploitpack.com/products/exploit-pack)~~ | ~~~20% off licenses and bundles.~~ | ~~`LIFETIME`~~ | Ended Nov 30 | Red | AI-assisted exploit-development framework with 46,000+ exploits, zero-days and debugger integration. Prices in EUR. · via [@epgh123](https://github.com/epgh123) |
+| ~~[Exploit Pack - Control Pack](https://www.exploitpack.com/products/control-pack)~~ | ~~20% off (€1,200 → €960) plus Lifetime licence~~ | ~~`LIFETIME`~~ | Ended Nov 30 | Red | Cross-platform C2 for stealthy post-exploitation and AI-assisted red-team operations. Prices in EUR. · via [@epgh123](https://github.com/epgh123) |
+| ~~[Exploit Pack - Kernel Pack](https://www.exploitpack.com/products/kernel-pack)~~ | ~~20% off (€1,200 → €960) plus Lifetime licence~~ | ~~`LIFETIME`~~ | Ended Nov 30 | Red | Kernel exploitation and C2 with 100+ LPE exploits, Ring-0 control and Data-Only Gadget tooling. Prices in EUR. · via [@epgh123](https://github.com/epgh123) |
+| ~~[Exploit Pack - Ultimate Pack + AI](https://www.exploitpack.com/products/ultimate-pack-discount)~~ | ~~Black Friday bundle €4,000~~ | — | Ended Nov 30 | Red | All-in-one offensive-security suite combining Exploit Pack, Control Pack and Kernel Pack with integrated AI. · via [@epgh123](https://github.com/epgh123) |
+| ~~[Noviscan](https://secufor.net/black-week/)~~ | ~~30-day free trial of Noviscan® Premium, then €9.90 a month~~ | ~~`BLACKFRIDAY26`~~ | Ended Nov 30 | Blue | Face recognition for your IP cameras. Faces are analysed on your computer, and Noviscan warns you when a face it does not know shows up. Windows, macOS or Linux. New Premium subscribers, once per account, monthly plan. A card is asked at sign-up; nothing is charged during the trial. Cancel before it ends to pay nothing. · via [@ludovic767](https://github.com/ludovic767) |
+| ~~[OffSeq Mirage](https://mirage.offseq.com/pricing)~~ | ~~50% off the first 3 months of any plan~~ | ~~`BFCM2026`~~ | Ended Nov 30 | Blue | Real-time honeypot threat intelligence with attacker attribution and STIX/MISP exports. Free plan (1 honeypot) plus the free CC BY 4.0 Mirage Feed. · via [@thistehneisen](https://github.com/thistehneisen) |
+| ~~[OSINTverse](https://osintverse.com/pricing)~~ | ~~10% off any credit top-up (wallet credited the full amount)~~ | ~~`BLACKFRIDAY10`~~ | Ended Nov 30 | Blue | OSINT investigation platform: search an email, username, phone, domain, name, IP, image or crypto wallet across 17 sources from one box, keep results in cases, map them in a team graph, or run it from the API and MCP server. Pay per lookup, no subscription. |
 
 ## Courses & Training
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [13Cubed](https://training.13cubed.com/) | $100 off all courses | `BLACKFRIDAY2026` | Nov 30 | Blue | DFIR and memory forensics courses by Richard Davis. |
-| [Blu Raven](https://academy.bluraven.io/courses) | Up to 40% off Courses | — | Nov 30 | Blue | Detection engineering and threat hunting courses, KQL-heavy. |
-| [Blue Cape Security](https://bluecapesecurity.com/training-tracks/) 💖 | $700 off HERO bundle | — | Nov 30 | Blue | Incident response training and certification. |
-| [Cloud Security Alliance](https://cloudsecurityalliance.org/p/cyber-monday-2026) | 50% off CSA training and exam tokens (CCSK, CCZT, TAISE) | — | Nov 30 | Cloud | 24-hour Cyber Monday sale; join the waitlist to get the code, team training and VILT excluded. |
-| [HackTricks Training](https://hacktricks-training.com/) | 20% off courses, 15% off labs & exams, 10% off bundles | — | Nov 30 | Red |  |
-| [ISA](https://programs.isa.org/blackfriday26) | 25% off eligible training and standards | — | Nov 17 – Nov 30 | Blue | ICS/OT security training and standards. Only the courses and standards listed on the sale page qualify. |
-| [Just Hacking Training](https://www.justhacking.com/types/courses-and-paths) | 25% off | `BFF25` | Nov 30 | Red/Blue | Hands-on cybersecurity training from practitioners for practitioners. |
-| [MalDev Academy](https://maldevacademy.com/) 💖 | 25% off courses | `BLKFRIDAY25` | Nov 30 | Red/Blue | Malware development and evasion. Useful for red teamers and for defenders who want to understand what they’re detecting. |
-| [Mission Infosec](https://devsecopspro.com/devsecops-pro-bfcm-2026) | Free access for 60 days - full course + labs | — | Nov 30 | DevSecOps / AppSec / Development | Learn by doing. Build security automation into pipelines using AWS and GitHub Actions. Anyone can use AI to write code. This course teaches you the skills to automate the security checks needed to deploy AI-written code safely. · via [@chad-butler-git](https://github.com/chad-butler-git) |
-| [Mobile Hacking Lab](https://ads.mobilehackinglab.com/bf/deals) | Mobile security course bundles from €249, up to 61% off | `DFA500`<br>`WEBKIT60`<br>`IOS999`<br>`BF26KU`<br>`BF26FCA` | Nov 30 (23:59 CET) | Red | Android and iOS exploitation and forensics bundles; the iOS WebKit course is presale. |
-| [Modern Security](https://www.modernsecurity.io/) | 20% off the Certified AI Security Expert (MSec-CAIS) certification | `msec-blackfriday20` | Nov 30 | Security / AI | Vendor page uses msec-blackfriday20; some trackers list msec-bf20. Try both at checkout. |
-| [ogSec](https://ogsec.co.uk/) | Up to 35% off courses | — | Nov 17 – Nov 30 | Red | Applied automatically, no code. |
-| [OnlySecurity](https://onlysecurity.com/black-friday/) | 15% off courses not already on sale, the first Plus or Max payment and the All Access pass | — | Nov 23 – Nov 30 | Red / Blue | Applied automatically at checkout, no code · via [@Kaicastledine](https://github.com/Kaicastledine) |
-| [OSINT Combine Academy](https://training.osintcombine.com/) | 26% off on-demand courses and bundles; 40% off AI Essentials; 30% off Agentic AI for OSINT | `all-courses-all-bundles`<br>`ai-essentials-2026`<br>`ctrl_alt_agent` | Nov 30 | Blue / OSINT | One code per offer, in the order listed in the deal. |
-| [Practical DevSecOps](https://www.practical-devsecops.com/black-friday-sale-2026/) 💖 | 15% off certs, up to $600 off bundles | — | Nov 30 | Security / AI | Hands-on DevSecOps certifications with practical exams. Bundles are where the bigger savings are. |
-| [PwnedLabs](https://pwnedlabs.io/) 💖 | 25% off boot camps and subscriptions | `BLACKFRIDAY25` | Nov 30 | red | Applies to ACRTP, MCRTP, GCRTP, AISRTP, KRTP bootcamps and lab subscriptions. |
-| [Red Team LLC](https://redteam.vip) | Founding Member (early access) price: $99 per course (full price $199 to $399); all 10 courses $799 | — | Nov 30 | Red | Physical entry, RFID and access control, social engineering, recon and reporting. Founding Members get every future video at no extra cost. Legal, Ethical & Regulatory Foundations goes from $99 to $199 on Dec 1. · via [@DavidProbinsky](https://github.com/DavidProbinsky) |
-| [RedTeamLeaders](https://courses.redteamleaders.com/catalog) | 50% off hacking labs and certifications | `BLACKFRIDAY50` | Nov 30 | Red | Pricing in Brazilian Real, verified discounts. DYOR. |
-| [SecurityPaths Academy](https://academy.securitypaths.com/courses) | 25% off Certified WiFiChallenge Professional (CWP) and Certified Recon Professional (CRP) | `blackfriday26` | Nov 21 – Nov 30 | Red | Formerly WiFi Challenge Academy. Wi-Fi pentesting and recon courses with labs, exam and certification. Code auto-applied at checkout. · via [@six2dez](https://github.com/six2dez) |
-| [SEKTOR7](https://sektor7.institute/) | Up to 40% off courses | — | Nov 30 (end date not published, recheck) | Red | Malware development and red team tradecraft courses. |
-| [TCM Security](https://tcm-sec.com/) | 50% off first payment on Academy memberships (go annual for the full value), 20% off certifications, learning paths, and live training | — | Nov 30 | Red / Blue | Applied automatically at checkout, no code |
-| [The SecOps Group (PentestingExams)](https://pentestingexams.com/) | 90% off all pentesting certification exams | `BF-90` | Nov 30 | Red | Exam vouchers only, not training. Discount is big enough to DYOR on the exam terms. |
-| [TrainSec](https://trainsec.net/cybersecurity-courses-black-friday-2026/) 💖 | 40% off individual courses and plans | `BF2026` | Nov 30 | Security / Dev | Windows internals, kernel and low-level security courses. |
-| [VantagePoint](https://vantagepoint.enciphers.com/) | 70% off hacking labs and certifications | — | Nov 30 | Red |  |
-| [Xintra](https://www.xintra.org/courses) 💖 | 30% off courses | — | Nov 26 – Nov 30 | blue | Individual purchases only, excludes enterprise sales. · via [@h0ng10](https://github.com/h0ng10) |
-| [ZephrSec](https://malwareless.training/) | 13.37% off the Malwareless course | `GUISING1337` | Nov 30 | Red | One-time purchase, no subscription or recurring fees. Red team tradecraft without relying on custom malware. · via [@ZephrFish](https://github.com/ZephrFish) |
-| [Zero-Point Security](https://www.zeropointsecurity.co.uk/courses) | 40% off courses, applied at checkout | — | Nov 30 | Red | Red team training, including CRTO. Discount applied at checkout, no code. |
 | [Applied Network Defense](https://networkdefense.io) 💖 | 25% off courses | — | Dec 1 (11:59 PM ET) | Blue |  |
 | [Cisco U. Store Learning Deals](https://www.cisco.com/site/us/en/learn/training-certifications/learning-deals.html) | 40% off Cisco U. Essentials and CCNA / DCAI bundles; 50% off CCNA 1.1 path | — | Dec 1 | Network / Blue | Extra 40% doorbusters on Cisco Modeling Labs and CCNA Automation/Cybersecurity paths run only Nov 30, 8am–12pm PT. |
 | [CyberWarFare Labs](https://cyberwarfare.live/) | Up to 90% off course bundles, individual certifications starting at $5, and Infinity Yearly Access for $49 with 2 free certifications and [More](https://github.com/RedTeamOperations/black-friday-cyber-sale-2026) | `INFINITY49 (Yearly), INFINITY5 (Monthly)` | Dec 1 | Red Team, Blue Team, Cloud Security, AI Security | via [@RedTeamOperations](https://github.com/RedTeamOperations) |
@@ -129,33 +102,51 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [OffSec](https://portal.offsec.com/checkout/?view=learn-one) 💖 | $550 off Learn One Courses | — | Jan 4, 2027 | Red / Blue / AI | Learn One is a year of access to one course with 2 exam attempts. [OffSec Promo Page](https://learn.offsec.com/level-20-promo). |
 | [Antisyphon Training](https://www.antisyphontraining.com/events/category/pay-forward-what-you-can/list/) 💖 | Not a black Friday Sale, but pay what you can on select courses year round | — | Ongoing | Red/Blue/AI | Live courses from the Black Hills InfoSec and others. Pay what you can on select classes, year-round. |
 | ~~[Whizlabs](https://www.whizlabs.com/black-friday/)~~ | ~~Up to 60% off Premium and Elite plans~~ | — | Ended Nov 28 | Cloud | Cloud and IT certification prep with practice tests and hands-on labs. No code. |
+| ~~[13Cubed](https://training.13cubed.com/)~~ | ~~$100 off all courses~~ | ~~`BLACKFRIDAY2026`~~ | Ended Nov 30 | Blue | DFIR and memory forensics courses by Richard Davis. |
+| ~~[Blu Raven](https://academy.bluraven.io/courses)~~ | ~~Up to 40% off Courses~~ | — | Ended Nov 30 | Blue | Detection engineering and threat hunting courses, KQL-heavy. |
+| ~~[Blue Cape Security](https://bluecapesecurity.com/training-tracks/)~~ 💖 | ~~$700 off HERO bundle~~ | — | Ended Nov 30 | Blue | Incident response training and certification. |
+| ~~[Cloud Security Alliance](https://cloudsecurityalliance.org/p/cyber-monday-2026)~~ | ~~50% off CSA training and exam tokens (CCSK, CCZT, TAISE)~~ | — | Ended Nov 30 | Cloud | 24-hour Cyber Monday sale; join the waitlist to get the code, team training and VILT excluded. |
+| ~~[HackTricks Training](https://hacktricks-training.com/)~~ | ~~20% off courses, 15% off labs & exams, 10% off bundles~~ | — | Ended Nov 30 | Red |  |
+| ~~[ISA](https://programs.isa.org/blackfriday26)~~ | ~~25% off eligible training and standards~~ | — | Ended Nov 30 | Blue | ICS/OT security training and standards. Only the courses and standards listed on the sale page qualify. |
+| ~~[Just Hacking Training](https://www.justhacking.com/types/courses-and-paths)~~ | ~~25% off~~ | ~~`BFF25`~~ | Ended Nov 30 | Red/Blue | Hands-on cybersecurity training from practitioners for practitioners. |
+| ~~[MalDev Academy](https://maldevacademy.com/)~~ 💖 | ~~25% off courses~~ | ~~`BLKFRIDAY25`~~ | Ended Nov 30 | Red/Blue | Malware development and evasion. Useful for red teamers and for defenders who want to understand what they’re detecting. |
+| ~~[Mission Infosec](https://devsecopspro.com/devsecops-pro-bfcm-2026)~~ | ~~Free access for 60 days - full course + labs~~ | — | Ended Nov 30 | DevSecOps / AppSec / Development | Learn by doing. Build security automation into pipelines using AWS and GitHub Actions. Anyone can use AI to write code. This course teaches you the skills to automate the security checks needed to deploy AI-written code safely. · via [@chad-butler-git](https://github.com/chad-butler-git) |
+| ~~[Mobile Hacking Lab](https://ads.mobilehackinglab.com/bf/deals)~~ | ~~Mobile security course bundles from €249, up to 61% off~~ | ~~`DFA500`~~<br>~~`WEBKIT60`~~<br>~~`IOS999`~~<br>~~`BF26KU`~~<br>~~`BF26FCA`~~ | Ended Nov 30 | Red | Android and iOS exploitation and forensics bundles; the iOS WebKit course is presale. |
+| ~~[Modern Security](https://www.modernsecurity.io/)~~ | ~~20% off the Certified AI Security Expert (MSec-CAIS) certification~~ | ~~`msec-blackfriday20`~~ | Ended Nov 30 | Security / AI | Vendor page uses msec-blackfriday20; some trackers list msec-bf20. Try both at checkout. |
+| ~~[ogSec](https://ogsec.co.uk/)~~ | ~~Up to 35% off courses~~ | — | Ended Nov 30 | Red | Applied automatically, no code. |
+| ~~[OnlySecurity](https://onlysecurity.com/black-friday/)~~ | ~~15% off courses not already on sale, the first Plus or Max payment and the All Access pass~~ | — | Ended Nov 30 | Red / Blue | Applied automatically at checkout, no code · via [@Kaicastledine](https://github.com/Kaicastledine) |
+| ~~[OSINT Combine Academy](https://training.osintcombine.com/)~~ | ~~26% off on-demand courses and bundles; 40% off AI Essentials; 30% off Agentic AI for OSINT~~ | ~~`all-courses-all-bundles`~~<br>~~`ai-essentials-2026`~~<br>~~`ctrl_alt_agent`~~ | Ended Nov 30 | Blue / OSINT | One code per offer, in the order listed in the deal. |
+| ~~[Practical DevSecOps](https://www.practical-devsecops.com/black-friday-sale-2026/)~~ 💖 | ~~15% off certs, up to $600 off bundles~~ | — | Ended Nov 30 | Security / AI | Hands-on DevSecOps certifications with practical exams. Bundles are where the bigger savings are. |
+| ~~[PwnedLabs](https://pwnedlabs.io/)~~ 💖 | ~~25% off boot camps and subscriptions~~ | ~~`BLACKFRIDAY25`~~ | Ended Nov 30 | red | Applies to ACRTP, MCRTP, GCRTP, AISRTP, KRTP bootcamps and lab subscriptions. |
+| ~~[Red Team LLC](https://redteam.vip)~~ | ~~Founding Member (early access) price: $99 per course (full price $199 to $399); all 10 courses $799~~ | — | Ended Nov 30 | Red | Physical entry, RFID and access control, social engineering, recon and reporting. Founding Members get every future video at no extra cost. Legal, Ethical & Regulatory Foundations goes from $99 to $199 on Dec 1. · via [@DavidProbinsky](https://github.com/DavidProbinsky) |
+| ~~[RedTeamLeaders](https://courses.redteamleaders.com/catalog)~~ | ~~50% off hacking labs and certifications~~ | ~~`BLACKFRIDAY50`~~ | Ended Nov 30 | Red | Pricing in Brazilian Real, verified discounts. DYOR. |
+| ~~[SecurityPaths Academy](https://academy.securitypaths.com/courses)~~ | ~~25% off Certified WiFiChallenge Professional (CWP) and Certified Recon Professional (CRP)~~ | ~~`blackfriday26`~~ | Ended Nov 30 | Red | Formerly WiFi Challenge Academy. Wi-Fi pentesting and recon courses with labs, exam and certification. Code auto-applied at checkout. · via [@six2dez](https://github.com/six2dez) |
+| ~~[SEKTOR7](https://sektor7.institute/)~~ | ~~Up to 40% off courses~~ | — | Ended Nov 30 | Red | Malware development and red team tradecraft courses. |
+| ~~[TCM Security](https://tcm-sec.com/)~~ | ~~50% off first payment on Academy memberships (go annual for the full value), 20% off certifications, learning paths, and live training~~ | — | Ended Nov 30 | Red / Blue | Applied automatically at checkout, no code |
+| ~~[The SecOps Group (PentestingExams)](https://pentestingexams.com/)~~ | ~~90% off all pentesting certification exams~~ | ~~`BF-90`~~ | Ended Nov 30 | Red | Exam vouchers only, not training. Discount is big enough to DYOR on the exam terms. |
+| ~~[TrainSec](https://trainsec.net/cybersecurity-courses-black-friday-2026/)~~ 💖 | ~~40% off individual courses and plans~~ | ~~`BF2026`~~ | Ended Nov 30 | Security / Dev | Windows internals, kernel and low-level security courses. |
+| ~~[VantagePoint](https://vantagepoint.enciphers.com/)~~ | ~~70% off hacking labs and certifications~~ | — | Ended Nov 30 | Red |  |
+| ~~[Xintra](https://www.xintra.org/courses)~~ 💖 | ~~30% off courses~~ | — | Ended Nov 30 | blue | Individual purchases only, excludes enterprise sales. · via [@h0ng10](https://github.com/h0ng10) |
+| ~~[ZephrSec](https://malwareless.training/)~~ | ~~13.37% off the Malwareless course~~ | ~~`GUISING1337`~~ | Ended Nov 30 | Red | One-time purchase, no subscription or recurring fees. Red team tradecraft without relying on custom malware. · via [@ZephrFish](https://github.com/ZephrFish) |
+| ~~[Zero-Point Security](https://www.zeropointsecurity.co.uk/courses)~~ | ~~40% off courses, applied at checkout~~ | — | Ended Nov 30 | Red | Red team training, including CRTO. Discount applied at checkout, no code. |
 
 ## Practical Labs
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [AppSecEngineer](https://www.appsecengineer.com/individuals/pricing) | 40% off Pro Plus annual plans and Bootcamps | `LEVELUP40` | Nov 30 | Security / AI | Hands-on AI security labs for securing AI agents and LLM apps, plus AppSec, cloud, Kubernetes and threat modeling tracks. · via [@abhaybhargav](https://github.com/abhaybhargav) |
-| [GenAI Security Lab](https://genaisecuritylab.com/pricing) | 40% off the yearly plan and the 4-Month Pass | `BLACKFRIDAY40` | Nov 30 (23:59 UTC) | Security / AI | 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout. |
-| [Iximiuz Labs](https://labs.iximiuz.com/) 💖 | Discounted Lifetime and Annual Subscriptions | — | Nov 30 | General | Browser-based playgrounds for Linux, containers, Kubernetes and networking. |
-| [SecDim](https://secdim.com/pricing) | Professional 35% off ($155.92/yr, was $239.88); Team 25% off ($261/user/yr, was $348) | `APPSECONABUDGET2026`<br>`APPSECTEAM2026` | Nov 30 (end date not published, recheck) | Dev / AppSec | Secure-coding labs. First code is for Professional, second for Team. |
 | [PentesterLab](https://pentesterlab.com/pro) | PRO 27% off, Student and Code Review for $699 | — | Dec 2 | Red / Dev | via [@noblevk21](https://github.com/noblevk21) |
 | [LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30) | 30% off one-year membership | `2026BF30` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 | [LabEx Pro (2 Years)](https://labex.io/checkout?type=4&coupon=2026BF50) | 50% off two-year membership | `2026BF50` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 | ~~[TryHackMe](https://tryhackme.com/black-friday)~~ | ~~40% off annual Premium, annual MAX and certifications~~ | — | Ended Nov 27 | Red / Blue | Auto-applied at checkout for individual accounts; certification bundles and business/education plans excluded, discount covers year one. |
+| ~~[AppSecEngineer](https://www.appsecengineer.com/individuals/pricing)~~ | ~~40% off Pro Plus annual plans and Bootcamps~~ | ~~`LEVELUP40`~~ | Ended Nov 30 | Security / AI | Hands-on AI security labs for securing AI agents and LLM apps, plus AppSec, cloud, Kubernetes and threat modeling tracks. · via [@abhaybhargav](https://github.com/abhaybhargav) |
+| ~~[GenAI Security Lab](https://genaisecuritylab.com/pricing)~~ | ~~40% off the yearly plan and the 4-Month Pass~~ | ~~`BLACKFRIDAY40`~~ | Ended Nov 30 | Security / AI | 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout. |
+| ~~[Iximiuz Labs](https://labs.iximiuz.com/)~~ 💖 | ~~Discounted Lifetime and Annual Subscriptions~~ | — | Ended Nov 30 | General | Browser-based playgrounds for Linux, containers, Kubernetes and networking. |
+| ~~[SecDim](https://secdim.com/pricing)~~ | ~~Professional 35% off ($155.92/yr, was $239.88); Team 25% off ($261/user/yr, was $348)~~ | ~~`APPSECONABUDGET2026`~~<br>~~`APPSECTEAM2026`~~ | Ended Nov 30 | Dev / AppSec | Secure-coding labs. First code is for Professional, second for Team. |
 
 ## Hardware
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Beelink](https://www.bee-link.com/pages/black-friday-cyber-monday) | Up to 17% off selected mini PCs and bundles | `BF495` | Nov 30 |  | BF495 is $100 off the GTR9 Pro |
-| [GL.iNet](https://www.gl-inet.com/en-us/pages/early-black-friday) | Up to 20% off routers, Comet remote KVMs and travel routers | — | Nov 19 – Nov 30 |  | OpenWrt-based routers and remote KVMs. Handy for out-of-band access to lab hardware. |
-| [Hak5](https://hak5.org/pages/hacked-november) ✨ | Up to 60% off holiday gift packs, plus an extra $5-10 off pentest gear with code | `H4CK3DN0V26`<br>`HACKEDCOIN` | Nov 30 |  | Gift pack prices need no code. HACKEDCOIN adds a free challenge coin on orders over $500 and stacks with H4CK3DN0V26. |
-| [KSEC Labs (UK) and KSEC EU](https://labs.ksec.co.uk/black-friday-sale/) | Spend and save up to £300 off, free gifts, 3 for 2 on RFID cards, deal prices on RFID and lock picking kits | — | Nov 23 – Nov 30 |  | EU store: [eu.ksec.co.uk](https://eu.ksec.co.uk/black-friday-sale/), up to €250 off. Members get early access from 23 Nov, everyone from 27 Nov · via [@Kaicastledine](https://github.com/Kaicastledine) |
-| [Minis Forum](https://store.minisforum.com/pages/minisforum-black-friday) ✨ | Discount varies daily, see site | — | Nov 11 – Nov 30 |  | Great compact homelab boxes |
-| [UGREEN NAS](https://ai.ugreen.com/pages/ugreen-nas-black-friday-deals) | Up to 31% off NAS, up to 32% off NAS + UPS bundles (DXP4800GT $527.99, DXP2800GT $349.99) | — | Nov 30 |  | Bundles live now; main sale starts Nov 19. 30-day price guarantee. |
-| [UniFi](https://store.ui.com/us/en/tags/black-friday) ✨ | Discount varies, see site | — | Nov 30 |  | Networking gear that’s popular for homelabs and SMB. |
-| [Yubico](https://www.yubico.com/us/store/2026/black-friday-sale/) ✨ | Mix and match up to four total keys from the YubiKey 5 Series, YubiKey Bio Series, and Security Key Series with 15% off through November 30, 2026. | — | Nov 19 – Nov 30 |  |  |
-| [Zima](https://shop.zimaspace.com/) ✨ | $15-60 off ZimaBoard and ZimaCube. | — | Nov 30 |  | x86 single-board servers. Good firewall and NAS builds. |
 | [Back Market](https://www.backmarket.com/en-us/e/black-friday) | Discount varies daily, see site | — | Dec 1 |  | refurb phones and hardware for labs |
 | [Geekom](https://www.geekompc.com/black-friday/) | Discount varies daily, see site | — | Dec 1 |  | Great compact homelab boxes |
 | [PPE - ATLAS Relay Kit](https://store.physicalexploit.com/products/atlas-relay-kit) | $30 off ($199 → $169) | — | Nov 27 – Dec 1 (11:59 PM ET) | Red / Physical | Two Chameleon Ultras, four USB-C adapters and an ATLAS license for two devices. Phones not included. Applies at checkout, no code. · via [@tweathers-sec](https://github.com/tweathers-sec) |
@@ -166,27 +157,36 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [Covert Instruments](https://covertinstruments.com/) | 20–30% off most tools plus free gifts | — | Dec 6 |  | Lockpicking and physical entry tools |
 | [ORICO](https://oricotechs.com/pages/black-friday-2026) | 15-20% off NAS and DAS, plus spend-more tiers | — | Dec 7 (11:59 PM PST) |  | Storage enclosures and small NAS units for homelab builds. No code. Cart-tier discounts don't apply to NAS or enclosures. |
 | ~~[System76](https://system76.com/)~~ | ~~Up to $200 off selected models~~ | — | Ended Nov 23 |  | Linux laptops and desktops. US customers only. |
+| ~~[Beelink](https://www.bee-link.com/pages/black-friday-cyber-monday)~~ | ~~Up to 17% off selected mini PCs and bundles~~ | ~~`BF495`~~ | Ended Nov 30 |  | BF495 is $100 off the GTR9 Pro |
+| ~~[GL.iNet](https://www.gl-inet.com/en-us/pages/early-black-friday)~~ | ~~Up to 20% off routers, Comet remote KVMs and travel routers~~ | — | Ended Nov 30 |  | OpenWrt-based routers and remote KVMs. Handy for out-of-band access to lab hardware. |
+| ~~[Hak5](https://hak5.org/pages/hacked-november)~~ ✨ | ~~Up to 60% off holiday gift packs, plus an extra $5-10 off pentest gear with code~~ | ~~`H4CK3DN0V26`~~<br>~~`HACKEDCOIN`~~ | Ended Nov 30 |  | Gift pack prices need no code. HACKEDCOIN adds a free challenge coin on orders over $500 and stacks with H4CK3DN0V26. |
+| ~~[KSEC Labs (UK) and KSEC EU](https://labs.ksec.co.uk/black-friday-sale/)~~ | ~~Spend and save up to £300 off, free gifts, 3 for 2 on RFID cards, deal prices on RFID and lock picking kits~~ | — | Ended Nov 30 |  | EU store: [eu.ksec.co.uk](https://eu.ksec.co.uk/black-friday-sale/), up to €250 off. Members get early access from 23 Nov, everyone from 27 Nov · via [@Kaicastledine](https://github.com/Kaicastledine) |
+| ~~[Minis Forum](https://store.minisforum.com/pages/minisforum-black-friday)~~ ✨ | ~~Discount varies daily, see site~~ | — | Ended Nov 30 |  | Great compact homelab boxes |
+| ~~[UGREEN NAS](https://ai.ugreen.com/pages/ugreen-nas-black-friday-deals)~~ | ~~Up to 31% off NAS, up to 32% off NAS + UPS bundles (DXP4800GT $527.99, DXP2800GT $349.99)~~ | — | Ended Nov 30 |  | Bundles live now; main sale starts Nov 19. 30-day price guarantee. |
+| ~~[UniFi](https://store.ui.com/us/en/tags/black-friday)~~ ✨ | ~~Discount varies, see site~~ | — | Ended Nov 30 |  | Networking gear that’s popular for homelabs and SMB. |
+| ~~[Yubico](https://www.yubico.com/us/store/2026/black-friday-sale/)~~ ✨ | ~~Mix and match up to four total keys from the YubiKey 5 Series, YubiKey Bio Series, and Security Key Series with 15% off through November 30, 2026.~~ | — | Ended Nov 30 |  |  |
+| ~~[Zima](https://shop.zimaspace.com/)~~ ✨ | ~~$15-60 off ZimaBoard and ZimaCube.~~ | — | Ended Nov 30 |  | x86 single-board servers. Good firewall and NAS builds. |
 
 ## 3D Printing & Maker
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [Arduino](https://store-usa.arduino.cc/collections/black-friday) ✨ | Discount varies daily, see site | — | Nov 30 |  |
-| [OpenELAB](https://openelab.io/) | €5/€10/€15 off orders over €150/€200/€300, plus sale prices (Livox Mid-360L LiDAR 30% off) | — | Nov 15 – Nov 30 (23:59 CET) | Electronics, dev boards and robotics parts. EU store, no code. |
-| [Prusa](https://www.prusa3d.com/p/black-friday-2026/) | Up to $960 in free gifts with printers, up to 40% off Prusament | — | Nov 30 (11:59 PM PST) | Extras rather than price cuts. Free shipping over $200. |
-| [Seeed Studio](https://www.seeedstudio.com/) | $20 off every $200 on 500+ selected products | — | Nov 30 | XIAO boards, Meshtastic/LoRa, Home Assistant kits. |
-| [SparkFun](https://www.sparkfun.com/november_deals) ✨ | Weekly deals (GNSS Nov 9–15, dev boards Nov 16–22), then 15% off SparkFun Originals Nov 23–30, max $150 off | `BFCM2026` | Nov 30 |  |
 | [Bambu Lab](https://us.store.bambulab.com/) | Black Friday pricing on all printers, no code needed | — | Dec 1 (2:00 AM ET) | 30-day price protection on eligible items, so buying early is low risk. |
 | [Elegoo](https://us.elegoo.com/pages/elegoo-black-friday) | Centauri Carbon 2 Combo $369, Saturn 4 Ultra 16K $399, up to 54% off accessories | — | Dec 1 (3 AM EST) | US prices match Elegoo's Halloween sale, so not a new low. |
 | ~~[Creality](https://store.creality.com/pages/sale)~~ | ~~Discount varies daily, see site~~ | — | Ended Nov 29 | 3D printers and accessories. |
 | ~~[RobotShop](https://www.robotshop.com/collections/on-sale)~~ ✨ | ~~Discount varies daily, see site~~ | — | Ended Nov 29 | Robotics and electronics parts, kits and tools. |
+| ~~[Arduino](https://store-usa.arduino.cc/collections/black-friday)~~ ✨ | ~~Discount varies daily, see site~~ | — | Ended Nov 30 |  |
+| ~~[OpenELAB](https://openelab.io/)~~ | ~~€5/€10/€15 off orders over €150/€200/€300, plus sale prices (Livox Mid-360L LiDAR 30% off)~~ | — | Ended Nov 30 | Electronics, dev boards and robotics parts. EU store, no code. |
+| ~~[Prusa](https://www.prusa3d.com/p/black-friday-2026/)~~ | ~~Up to $960 in free gifts with printers, up to 40% off Prusament~~ | — | Ended Nov 30 | Extras rather than price cuts. Free shipping over $200. |
+| ~~[Seeed Studio](https://www.seeedstudio.com/)~~ | ~~$20 off every $200 on 500+ selected products~~ | — | Ended Nov 30 | XIAO boards, Meshtastic/LoRa, Home Assistant kits. |
+| ~~[SparkFun](https://www.sparkfun.com/november_deals)~~ ✨ | ~~Weekly deals (GNSS Nov 9–15, dev boards Nov 16–22), then 15% off SparkFun Originals Nov 23–30, max $150 off~~ | ~~`BFCM2026`~~ | Ended Nov 30 |  |
 
 ## Books
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [The CloudSec Engineer](https://engineer.cloudsecbooks.com/) | 20% off | `CYBERNOVEMBER26` | Nov 30 | Book on cloud security engineering. |
 | ~~[No Starch Press](https://nostarch.com/)~~ | ~~40% off sitewide~~ | — | Ended Nov 29 | 40% off site wide |
+| ~~[The CloudSec Engineer](https://engineer.cloudsecbooks.com/)~~ | ~~20% off~~ | ~~`CYBERNOVEMBER26`~~ | Ended Nov 30 | Book on cloud security engineering. |
 
 ## Wearables
 
@@ -200,22 +200,14 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Steam (hacking & programming games)](https://store.steampowered.com/) | Black Friday sale — watch Hacknet (low $1.49), EXAPUNKS, Zachtronics Puzzle Pack | — | Nov 26 – Nov 30 (10 AM PT) |  | Bitburner is free year-round. Hacknet teaches real Linux commands. |
 | [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) | Free daily beginner-friendly security challenges | — | Dec 1 – Dec 24 | Red / Blue | New task daily at 4 PM GMT. Free account. |
 | [The Firewall Trail](https://pslorenz.github.io/firewall-trail/) | Free, always | — | Ongoing | Blue | Oregon Trail–style browser game. Survive a year in security, from the help desk to the boardroom. Full disclosure, I made this one. Bugs and feedback welcome via GitHub issues. |
+| ~~[Steam (hacking & programming games)](https://store.steampowered.com/)~~ | ~~Black Friday sale — watch Hacknet (low $1.49), EXAPUNKS, Zachtronics Puzzle Pack~~ | — | Ended Nov 30 |  | Bitburner is free year-round. Hacknet teaches real Linux commands. |
 
 ## Services
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [1Password](https://1password.com/) | 50% off Individual annual ($2.99/mo first year); Families $4.49/mo | — | Nov 30 | General | New customers, first year only. 14-day free trial, no card needed. |
-| [DeleteMe](https://joindeleteme.com/) | 20% off privacy plans for new members | `BFCM2026` | Nov 30 | Privacy | Data broker removal service. New members only. |
-| [Grayhat Warfare](https://grayhatwarfare.com/packages) | Get premium for €160 for the first year, down from €300, or Enterprise for €450 for the first year, down from €960 | — | Nov 30 | Security | Search public buckets (S3, Azure Blob Storage, Digital Ocean Spaces, etc.) · via [@h0ng10](https://github.com/h0ng10) |
-| [Miget](https://miget.com/plans) | 33% off for 12 months on a new workspace | `BLACKFRIDAY26` | Nov 27 – Nov 30 (end of day CET) | Cloud | Cloud platform for apps, databases and workers on one compute plan, deployed from Git, Docker or a coding agent. EU and US regions. |
-| [Proton Drive](https://proton.me/drive/pricing) ✨ | 50% off Drive Plus, first year | — | Nov 30 | Privacy | Encrypted cloud storage. |
-| [Proton Mail](https://proton.me/mail/black-friday) ✨ | 50% off Mail Plus or Proton Unlimited for a year; Unlimited first month $1 | — | Nov 30 |  | Mail Plus $2.49/mo, Unlimited $6.49/mo billed annually. Unlimited includes Mail, VPN, Pass, Drive. 30-day money-back guarantee. |
-| [Proton Pass](https://proton.me/pass) | 60% off Pass Plus | — | Nov 30 | Privacy | Password manager with hide-my-email aliases. |
-| [Tuta](https://tuta.com/black-friday) | Additional 12 months free on Revolutionary or Legend plans (2 years for the price of 1) | — | Nov 30 | Privacy | Encrypted email and calendar, Germany-based. New customers only. |
 | [Faivelo](https://faivelo.com/black-friday) | 80% off email hosting for your own domain, $12 for the year instead of $60, renews at $12 (new customers, first 500 accounts) | — | Dec 1 | General | Unlimited mailboxes, aliases and domains on one plan, 25 GB shared storage, webmail and calendar, works with any IMAP app. Bring your own domain · via [@ethannschwartz](https://github.com/ethannschwartz) |
 | [Keeper Security](https://www.keepersecurity.com/pricing/personal-and-family.html) | 40% off personal plans | — | Dec 1 | General | Personal plans only, not business. |
 | [Kinsta](https://kinsta.com/black-friday/) | 3 months free on annual plans or 50% off the first 3 months on monthly plans (new customers) | — | Dec 1 | Cloud | Managed hosting for WordPress secured by Cloudflare, with Vulnerability Protection by Patchstack, SOC 2 and ISO 27001 compliance · via [@vanani11](https://github.com/vanani11) |
@@ -225,6 +217,14 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [Spaceship](https://www.spaceship.com/) | .com for $3.60 first year | `COM67` | Nov 2 – Dec 4 | general | Domain for that project you probably won't start for a while. One per customer, new registrations only. Renews at ~$10.68 + ICANN fee, one of the lowest renewals out there. |
 | [anon.li](https://anon.li/) | 40% off for 12 months | `BLKFRI40` | Dec 6 | Privacy | Email aliasing to keep your real address out of signups. |
 | [Wortell](https://insights.wortell.nl/table-top) | Free facilitated cybersecurity tabletop exercise for organisations | — | Ongoing | Blue | Realistic cyber crisis simulation to assess incident response readiness, with a recommendations report and proof of completion for audit purposes. No code needed, request via the landing page. Limited-time offer, no end date published. |
+| ~~[1Password](https://1password.com/)~~ | ~~50% off Individual annual ($2.99/mo first year); Families $4.49/mo~~ | — | Ended Nov 30 | General | New customers, first year only. 14-day free trial, no card needed. |
+| ~~[DeleteMe](https://joindeleteme.com/)~~ | ~~20% off privacy plans for new members~~ | ~~`BFCM2026`~~ | Ended Nov 30 | Privacy | Data broker removal service. New members only. |
+| ~~[Grayhat Warfare](https://grayhatwarfare.com/packages)~~ | ~~Get premium for €160 for the first year, down from €300, or Enterprise for €450 for the first year, down from €960~~ | — | Ended Nov 30 | Security | Search public buckets (S3, Azure Blob Storage, Digital Ocean Spaces, etc.) · via [@h0ng10](https://github.com/h0ng10) |
+| ~~[Miget](https://miget.com/plans)~~ | ~~33% off for 12 months on a new workspace~~ | ~~`BLACKFRIDAY26`~~ | Ended Nov 30 | Cloud | Cloud platform for apps, databases and workers on one compute plan, deployed from Git, Docker or a coding agent. EU and US regions. |
+| ~~[Proton Drive](https://proton.me/drive/pricing)~~ ✨ | ~~50% off Drive Plus, first year~~ | — | Ended Nov 30 | Privacy | Encrypted cloud storage. |
+| ~~[Proton Mail](https://proton.me/mail/black-friday)~~ ✨ | ~~50% off Mail Plus or Proton Unlimited for a year; Unlimited first month $1~~ | — | Ended Nov 30 |  | Mail Plus $2.49/mo, Unlimited $6.49/mo billed annually. Unlimited includes Mail, VPN, Pass, Drive. 30-day money-back guarantee. |
+| ~~[Proton Pass](https://proton.me/pass)~~ | ~~60% off Pass Plus~~ | — | Ended Nov 30 | Privacy | Password manager with hide-my-email aliases. |
+| ~~[Tuta](https://tuta.com/black-friday)~~ | ~~Additional 12 months free on Revolutionary or Legend plans (2 years for the price of 1)~~ | — | Ended Nov 30 | Privacy | Encrypted email and calendar, Germany-based. New customers only. |
 
 ## Contribute
 
