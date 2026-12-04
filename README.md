@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**40 active deals** of 148 listed
+**38 active deals** of 148 listed
 
-_Last updated: Dec 3, 2026 02:11 PST_
+_Last updated: Dec 4, 2026 08:56 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,8 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty) | 40% off the first year of the yearly plan | `BLACKFRIDAY26` | Dec 3 | Red | Burp Suite extension that turns your methodology into automated vulnerability checks, with a visual profile editor, Smart Scan rules, multi-step scans and an optional AI Scanner. Requires Burp Suite Professional. Includes Burp Bounty Server. · via [@wagiro](https://github.com/wagiro) |
-| [Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server) | 40% off the first year of the yearly plan | `BLACKFRIDAY26` | Dec 3 | Red | Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents. · via [@wagiro](https://github.com/wagiro) |
 | [Beagle Security](https://beaglesecurity.com/black-friday-sale) | 35% off annual or 20% off monthly plans | `BFCMM26` | Dec 4 | Red / AppSec | AI-driven web app and API pentest SaaS; new or free-plan users only, first year or first 6 months then normal renewal. |
 | [PortDroid](https://portdroid.net/black-friday-2026/) ✨ | 50% off PortDroid Pro | `CYBER_2026` | Dec 4 | general | Android network toolkit with 17 tools. Android only; one-time lifetime purchase. Enter the code inside the app, not on the website. |
 | [Akev](https://akev.dev/pricing) | 30% off the Pro licence (one-time, $49 → $34.30) | `BLACKFRIDAY` | Dec 6 (23:59 UTC) | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
@@ -70,6 +68,8 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[EnigmaIS](https://myownca.com/)~~ | ~~80% off Starter Pack~~ | ~~`BLACK-FRIDAY-2026-STARTER-80`~~ | Ended Dec 2 | Blue / Dev / Networking | Self-hosted PKI and private Certificate Authority management platform. ACME automation, TLS/mTLS certificates, HSM integration, certificate lifecycle management and offline root CA support. [GitHub](https://github.com/EnigmaIS/myOwnCA). Apply the code at checkout. · via [@Walkerovski](https://github.com/Walkerovski) |
 | ~~[OffSeq Breach](https://breach.offseq.com/#pricing)~~ | ~~50% off the first billing period of any paid plan~~ | ~~`BLACK`~~ | Ended Dec 2 | Blue | Leaked-credential monitoring for your domains across breach datasets, forums and Telegram. Free start. · via [@thistehneisen](https://github.com/thistehneisen) |
 | ~~[OffSeq Pulse](https://pulse.offseq.com/pricing)~~ | ~~50% off the first year or first month for new customers~~ | — | Ended Dec 2 | Blue | EU-hosted device posture and NIS2/CIS compliance for Windows, macOS and Linux. First 2 devices free. · via [@thistehneisen](https://github.com/thistehneisen) |
+| ~~[Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Burp Suite extension that turns your methodology into automated vulnerability checks, with a visual profile editor, Smart Scan rules, multi-step scans and an optional AI Scanner. Requires Burp Suite Professional. Includes Burp Bounty Server. · via [@wagiro](https://github.com/wagiro) |
+| ~~[Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents. · via [@wagiro](https://github.com/wagiro) |
 
 ## Courses & Training
 

@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday",
   "license": "CC-BY-4.0",
-  "generated": "2026-12-03T10:11:31+00:00",
+  "generated": "2026-12-04T16:56:32+00:00",
   "deals": [
     {
       "section": "tools",
@@ -405,7 +405,7 @@
       "ends": "2026-12-03",
       "ends_note": null,
       "evergreen": false,
-      "ended": false,
+      "ended": true,
       "focus": "Red",
       "notes": "Burp Suite extension that turns your methodology into automated vulnerability checks, with a visual profile editor, Smart Scan rules, multi-step scans and an optional AI Scanner. Requires Burp Suite Professional. Includes Burp Bounty Server.",
       "via": "wagiro",
@@ -425,7 +425,7 @@
       "ends": "2026-12-03",
       "ends_note": null,
       "evergreen": false,
-      "ended": false,
+      "ended": true,
       "focus": "Red",
       "notes": "Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents.",
       "via": "wagiro",
