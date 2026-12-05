@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**38 active deals** of 148 listed
+**29 active deals** of 148 listed
 
-_Last updated: Dec 4, 2026 08:56 PST_
+_Last updated: Dec 5, 2026 09:09 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,8 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Beagle Security](https://beaglesecurity.com/black-friday-sale) | 35% off annual or 20% off monthly plans | `BFCMM26` | Dec 4 | Red / AppSec | AI-driven web app and API pentest SaaS; new or free-plan users only, first year or first 6 months then normal renewal. |
-| [PortDroid](https://portdroid.net/black-friday-2026/) ✨ | 50% off PortDroid Pro | `CYBER_2026` | Dec 4 | general | Android network toolkit with 17 tools. Android only; one-time lifetime purchase. Enter the code inside the app, not on the website. |
 | [Akev](https://akev.dev/pricing) | 30% off the Pro licence (one-time, $49 → $34.30) | `BLACKFRIDAY` | Dec 6 (23:59 UTC) | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
 | [Hex-Rays](https://hex-rays.com/cyber-week-2026) | 50% off IDA Pro (individuals), 30% off IDA Pro (companies) | `CYBER50`<br>`CYBER30` | Dec 6 | Red / Blue | IDA Pro Disassembler · via [@h0ng10](https://github.com/h0ng10) |
 | [Scanify](https://scanify.to/pricing?code=BFPRO) | 50% off Pro for 3 months ($10/mo instead of $20) | `BFPRO` | Dec 9 | Blue | Link, file, QR code and IP checker with 95+ antivirus engines, domain age, redirects and a sandbox screenshot. Renews at $20/mo, cancel anytime. · via [@techkar1m](https://github.com/techkar1m) |
@@ -70,14 +68,13 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[OffSeq Pulse](https://pulse.offseq.com/pricing)~~ | ~~50% off the first year or first month for new customers~~ | — | Ended Dec 2 | Blue | EU-hosted device posture and NIS2/CIS compliance for Windows, macOS and Linux. First 2 devices free. · via [@thistehneisen](https://github.com/thistehneisen) |
 | ~~[Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Burp Suite extension that turns your methodology into automated vulnerability checks, with a visual profile editor, Smart Scan rules, multi-step scans and an optional AI Scanner. Requires Burp Suite Professional. Includes Burp Bounty Server. · via [@wagiro](https://github.com/wagiro) |
 | ~~[Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents. · via [@wagiro](https://github.com/wagiro) |
+| ~~[Beagle Security](https://beaglesecurity.com/black-friday-sale)~~ | ~~35% off annual or 20% off monthly plans~~ | ~~`BFCMM26`~~ | Ended Dec 4 | Red / AppSec | AI-driven web app and API pentest SaaS; new or free-plan users only, first year or first 6 months then normal renewal. |
+| ~~[PortDroid](https://portdroid.net/black-friday-2026/)~~ ✨ | ~~50% off PortDroid Pro~~ | ~~`CYBER_2026`~~ | Ended Dec 4 | general | Android network toolkit with 17 tools. Android only; one-time lifetime purchase. Enter the code inside the app, not on the website. |
 
 ## Courses & Training
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [8kSec Academy](https://academy.8ksec.io/) | 15% off all on-demand mobile & AI security courses (CAISR, CMSE, OMSE, CISR, CASR) | `BLACKFRIDAY15` | Dec 4 | Red / AI | via [@sandra44dev](https://github.com/sandra44dev) |
-| [Centri (formerly Security Blue Team)](https://centri.org/black-friday) | Up to 40% off: BTL2 and CSOM 40%, CDEA 20%, BTL1 and CPTA 10%; bundle at £699 | — | Nov 27 – Dec 4 | Blue | Blue team certifications, including BTL1. No code needed. |
-| [Linux Foundation](https://training.linuxfoundation.org/) | Up to 65% off training and certifications | — | Dec 4 | Linux / Cloud | Announced as a save-the-date starting Nov 27; per-product terms not published yet. |
 | [pwn.guide](https://pwn.guide) | 20% off plans | `BLKFRI20` | Dec 5 | Red |  |
 | [Altered Security](https://www.alteredsecurity.com/) 💖 | 20% off all courses and bootcamps, plus an extra 5% when you buy 2 or more items | — | Nov 23 – Dec 6 | Red | Red team, Active Directory and Azure labs and bootcamps. No code needed; use your purchase up to 6 months later. |
 | [Pluralsight](https://www.pluralsight.com/pricing) | 60% off the first billing period of new Individual plans (Tech Essentials excluded) | — | Nov 24 – Dec 6 (11:59 PM ET) | General / Cloud / Dev | Applied in cart, no code. New subscribers only; renews at full price. |
@@ -129,6 +126,9 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Practical Physical Exploitation (PPE)](https://physicalexploit.com/training/in-person)~~ | ~~$1,000 off the in-person Practical Physical Exploitation course ($3,000 → $2,000)~~ | — | Ended Dec 1 | Red / Physical | Hands-on physical security assessment training covering RFID and access control, bypass techniques and reporting. Applies at checkout, no code. · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | ~~[TheXero Training Academy](https://training.thexero.co.uk/)~~ | ~~67% off Wireless Operator course~~ | — | Ended Dec 1 | Red |  |
 | ~~[Wireshark Labs](https://wiresharklabs.org/)~~ | ~~Hands-on Wireshark labs with real packet captures: WCA exam prep $199.99 → $99.99, Ranger (real-world cases) $249.99 → $179.99~~ | ~~`PACKETFRIDAY`~~ | Ended Dec 1 | Networking | via [@oripka](https://github.com/oripka) |
+| ~~[8kSec Academy](https://academy.8ksec.io/)~~ | ~~15% off all on-demand mobile & AI security courses (CAISR, CMSE, OMSE, CISR, CASR)~~ | ~~`BLACKFRIDAY15`~~ | Ended Dec 4 | Red / AI | via [@sandra44dev](https://github.com/sandra44dev) |
+| ~~[Centri (formerly Security Blue Team)](https://centri.org/black-friday)~~ | ~~Up to 40% off: BTL2 and CSOM 40%, CDEA 20%, BTL1 and CPTA 10%; bundle at £699~~ | — | Ended Dec 4 | Blue | Blue team certifications, including BTL1. No code needed. |
+| ~~[Linux Foundation](https://training.linuxfoundation.org/)~~ | ~~Up to 65% off training and certifications~~ | — | Ended Dec 4 | Linux / Cloud | Announced as a save-the-date starting Nov 27; per-product terms not published yet. |
 
 ## Practical Labs
 
@@ -208,10 +208,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Bordfeed](https://bordfeed.com/black-friday) | 50% off the first 3 months on Pro, Max or Ultra (Pro $79 → $39.50/mo); yearly plans 50% off the first year | `BFCM50` | Nov 27 – Dec 4 (23:59 CET) | Dev | Job data API: 500,000+ live jobs from company hiring pages, refreshed every night, closed roles removed. Get them by REST API, webhooks, email digests or an MCP server for ChatGPT and Claude. New subscriptions only. $20 free credit on sign-up, no card. · via [@tomaslau](https://github.com/tomaslau) |
-| [Incogni](https://incogni.com/) | 58% off annual plans | `BFCM26` | Dec 4 | Privacy | Data broker removal service. Useful for exec and personal exposure reduction. |
-| [Porkbun](https://porkbun.com/) | Rolling Black Friday deals, new drops Nov 19, 23 and 27 | — | Dec 4 | general | Flat pricing with cheap renewals all year. .com not discounted yet; check back after each drop. |
-| [Spaceship](https://www.spaceship.com/) | .com for $3.60 first year | `COM67` | Nov 2 – Dec 4 | general | Domain for that project you probably won't start for a while. One per customer, new registrations only. Renews at ~$10.68 + ICANN fee, one of the lowest renewals out there. |
 | [anon.li](https://anon.li/) | 40% off for 12 months | `BLKFRI40` | Dec 6 | Privacy | Email aliasing to keep your real address out of signups. |
 | [Wortell](https://insights.wortell.nl/table-top) | Free facilitated cybersecurity tabletop exercise for organisations | — | Ongoing | Blue | Realistic cyber crisis simulation to assess incident response readiness, with a recommendations report and proof of completion for audit purposes. No code needed, request via the landing page. Limited-time offer, no end date published. |
 | ~~[1Password](https://1password.com/)~~ | ~~50% off Individual annual ($2.99/mo first year); Families $4.49/mo~~ | — | Ended Nov 30 | General | New customers, first year only. 14-day free trial, no card needed. |
@@ -225,6 +221,10 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Faivelo](https://faivelo.com/black-friday)~~ | ~~80% off email hosting for your own domain, $12 for the year instead of $60, renews at $12 (new customers, first 500 accounts)~~ | — | Ended Dec 1 | General | Unlimited mailboxes, aliases and domains on one plan, 25 GB shared storage, webmail and calendar, works with any IMAP app. Bring your own domain · via [@ethannschwartz](https://github.com/ethannschwartz) |
 | ~~[Keeper Security](https://www.keepersecurity.com/pricing/personal-and-family.html)~~ | ~~40% off personal plans~~ | — | Ended Dec 1 | General | Personal plans only, not business. |
 | ~~[Kinsta](https://kinsta.com/black-friday/)~~ | ~~3 months free on annual plans or 50% off the first 3 months on monthly plans (new customers)~~ | — | Ended Dec 1 | Cloud | Managed hosting for WordPress secured by Cloudflare, with Vulnerability Protection by Patchstack, SOC 2 and ISO 27001 compliance · via [@vanani11](https://github.com/vanani11) |
+| ~~[Bordfeed](https://bordfeed.com/black-friday)~~ | ~~50% off the first 3 months on Pro, Max or Ultra (Pro $79 → $39.50/mo); yearly plans 50% off the first year~~ | ~~`BFCM50`~~ | Ended Dec 4 | Dev | Job data API: 500,000+ live jobs from company hiring pages, refreshed every night, closed roles removed. Get them by REST API, webhooks, email digests or an MCP server for ChatGPT and Claude. New subscriptions only. $20 free credit on sign-up, no card. · via [@tomaslau](https://github.com/tomaslau) |
+| ~~[Incogni](https://incogni.com/)~~ | ~~58% off annual plans~~ | ~~`BFCM26`~~ | Ended Dec 4 | Privacy | Data broker removal service. Useful for exec and personal exposure reduction. |
+| ~~[Porkbun](https://porkbun.com/)~~ | ~~Rolling Black Friday deals, new drops Nov 19, 23 and 27~~ | — | Ended Dec 4 | general | Flat pricing with cheap renewals all year. .com not discounted yet; check back after each drop. |
+| ~~[Spaceship](https://www.spaceship.com/)~~ | ~~.com for $3.60 first year~~ | ~~`COM67`~~ | Ended Dec 4 | general | Domain for that project you probably won't start for a while. One per customer, new registrations only. Renews at ~$10.68 + ICANN fee, one of the lowest renewals out there. |
 
 ## Contribute
 
