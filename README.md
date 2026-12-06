@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**29 active deals** of 148 listed
+**28 active deals** of 148 listed
 
-_Last updated: Dec 5, 2026 09:09 PST_
+_Last updated: Dec 6, 2026 09:03 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -75,7 +75,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [pwn.guide](https://pwn.guide) | 20% off plans | `BLKFRI20` | Dec 5 | Red |  |
 | [Altered Security](https://www.alteredsecurity.com/) 💖 | 20% off all courses and bootcamps, plus an extra 5% when you buy 2 or more items | — | Nov 23 – Dec 6 | Red | Red team, Active Directory and Azure labs and bootcamps. No code needed; use your purchase up to 6 months later. |
 | [Pluralsight](https://www.pluralsight.com/pricing) | 60% off the first billing period of new Individual plans (Tech Essentials excluded) | — | Nov 24 – Dec 6 (11:59 PM ET) | General / Cloud / Dev | Applied in cart, no code. New subscribers only; renews at full price. |
 | [Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS) | Practical TLS: 83% off -- only $50, originally $297 | `BF2026TLS` | Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
@@ -129,6 +128,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[8kSec Academy](https://academy.8ksec.io/)~~ | ~~15% off all on-demand mobile & AI security courses (CAISR, CMSE, OMSE, CISR, CASR)~~ | ~~`BLACKFRIDAY15`~~ | Ended Dec 4 | Red / AI | via [@sandra44dev](https://github.com/sandra44dev) |
 | ~~[Centri (formerly Security Blue Team)](https://centri.org/black-friday)~~ | ~~Up to 40% off: BTL2 and CSOM 40%, CDEA 20%, BTL1 and CPTA 10%; bundle at £699~~ | — | Ended Dec 4 | Blue | Blue team certifications, including BTL1. No code needed. |
 | ~~[Linux Foundation](https://training.linuxfoundation.org/)~~ | ~~Up to 65% off training and certifications~~ | — | Ended Dec 4 | Linux / Cloud | Announced as a save-the-date starting Nov 27; per-product terms not published yet. |
+| ~~[pwn.guide](https://pwn.guide)~~ | ~~20% off plans~~ | ~~`BLKFRI20`~~ | Ended Dec 5 | Red |  |
 
 ## Practical Labs
 

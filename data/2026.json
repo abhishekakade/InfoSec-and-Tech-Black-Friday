@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday",
   "license": "CC-BY-4.0",
-  "generated": "2026-12-05T17:09:19+00:00",
+  "generated": "2026-12-06T17:03:59+00:00",
   "deals": [
     {
       "section": "tools",
@@ -1149,7 +1149,7 @@
       "ends": "2026-12-05",
       "ends_note": null,
       "evergreen": false,
-      "ended": false,
+      "ended": true,
       "focus": "Red",
       "notes": null,
       "via": null,
