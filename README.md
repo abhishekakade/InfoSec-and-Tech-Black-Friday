@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**28 active deals** of 148 listed
+**21 active deals** of 148 listed
 
-_Last updated: Dec 6, 2026 09:03 PST_
+_Last updated: Dec 7, 2026 13:49 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,8 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Akev](https://akev.dev/pricing) | 30% off the Pro licence (one-time, $49 → $34.30) | `BLACKFRIDAY` | Dec 6 (23:59 UTC) | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
-| [Hex-Rays](https://hex-rays.com/cyber-week-2026) | 50% off IDA Pro (individuals), 30% off IDA Pro (companies) | `CYBER50`<br>`CYBER30` | Dec 6 | Red / Blue | IDA Pro Disassembler · via [@h0ng10](https://github.com/h0ng10) |
 | [Scanify](https://scanify.to/pricing?code=BFPRO) | 50% off Pro for 3 months ($10/mo instead of $20) | `BFPRO` | Dec 9 | Blue | Link, file, QR code and IP checker with 95+ antivirus engines, domain age, redirects and a sandbox screenshot. Renews at $20/mo, cancel anytime. · via [@techkar1m](https://github.com/techkar1m) |
 | [ExposureDrift](https://exposuredrift.com) | Early-user pre-launch offer: 50% off for a full year for the first 100 users + 15-day risk-free trial. Launches Dec 14 (end date is a placeholder) | — | Dec 30 | Blue | Continuous attack surface management - JS secret scanning, outside-in API inventory and exposure monitoring. Free DNS, headers/TLS audits and CVE/ransomware trackers available now. · via [@rxrsec](https://github.com/rxrsec) |
 | [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
@@ -70,14 +68,13 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents. · via [@wagiro](https://github.com/wagiro) |
 | ~~[Beagle Security](https://beaglesecurity.com/black-friday-sale)~~ | ~~35% off annual or 20% off monthly plans~~ | ~~`BFCMM26`~~ | Ended Dec 4 | Red / AppSec | AI-driven web app and API pentest SaaS; new or free-plan users only, first year or first 6 months then normal renewal. |
 | ~~[PortDroid](https://portdroid.net/black-friday-2026/)~~ ✨ | ~~50% off PortDroid Pro~~ | ~~`CYBER_2026`~~ | Ended Dec 4 | general | Android network toolkit with 17 tools. Android only; one-time lifetime purchase. Enter the code inside the app, not on the website. |
+| ~~[Akev](https://akev.dev/pricing)~~ | ~~30% off the Pro licence (one-time, $49 → $34.30)~~ | ~~`BLACKFRIDAY`~~ | Ended Dec 6 | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
+| ~~[Hex-Rays](https://hex-rays.com/cyber-week-2026)~~ | ~~50% off IDA Pro (individuals), 30% off IDA Pro (companies)~~ | ~~`CYBER50`~~<br>~~`CYBER30`~~ | Ended Dec 6 | Red / Blue | IDA Pro Disassembler · via [@h0ng10](https://github.com/h0ng10) |
 
 ## Courses & Training
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Altered Security](https://www.alteredsecurity.com/) 💖 | 20% off all courses and bootcamps, plus an extra 5% when you buy 2 or more items | — | Nov 23 – Dec 6 | Red | Red team, Active Directory and Azure labs and bootcamps. No code needed; use your purchase up to 6 months later. |
-| [Pluralsight](https://www.pluralsight.com/pricing) | 60% off the first billing period of new Individual plans (Tech Essentials excluded) | — | Nov 24 – Dec 6 (11:59 PM ET) | General / Cloud / Dev | Applied in cart, no code. New subscribers only; renews at full price. |
-| [Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS) | Practical TLS: 83% off -- only $50, originally $297 | `BF2026TLS` | Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
 | [CloudBreach](https://cloudbreach.io/blackfriday) | 30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419) | `BlackFriday26` | Dec 7 (23:59 EET) | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
 | [Hexordia](https://learn.hexordia.com/s/store) | 35% off Hexordia classes and class vouchers | `26BF35` | Nov 23 – Dec 7 (11:59 PM ET) | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
 | [Level Effect](https://www.leveleffect.com/pricing) | About 17% off the first year of Adventurer ($243.60) or Guardian ($663.60) | — | Dec 7 | Blue | Vendor advertises 30% off, but that's against monthly billing; against the normal yearly price it's about 17%. Renews at $295 or $805. |
@@ -129,6 +126,9 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Centri (formerly Security Blue Team)](https://centri.org/black-friday)~~ | ~~Up to 40% off: BTL2 and CSOM 40%, CDEA 20%, BTL1 and CPTA 10%; bundle at £699~~ | — | Ended Dec 4 | Blue | Blue team certifications, including BTL1. No code needed. |
 | ~~[Linux Foundation](https://training.linuxfoundation.org/)~~ | ~~Up to 65% off training and certifications~~ | — | Ended Dec 4 | Linux / Cloud | Announced as a save-the-date starting Nov 27; per-product terms not published yet. |
 | ~~[pwn.guide](https://pwn.guide)~~ | ~~20% off plans~~ | ~~`BLKFRI20`~~ | Ended Dec 5 | Red |  |
+| ~~[Altered Security](https://www.alteredsecurity.com/)~~ 💖 | ~~20% off all courses and bootcamps, plus an extra 5% when you buy 2 or more items~~ | — | Ended Dec 6 | Red | Red team, Active Directory and Azure labs and bootcamps. No code needed; use your purchase up to 6 months later. |
+| ~~[Pluralsight](https://www.pluralsight.com/pricing)~~ | ~~60% off the first billing period of new Individual plans (Tech Essentials excluded)~~ | — | Ended Dec 6 | General / Cloud / Dev | Applied in cart, no code. New subscribers only; renews at full price. |
+| ~~[Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS)~~ | ~~Practical TLS: 83% off -- only $50, originally $297~~ | ~~`BF2026TLS`~~ | Ended Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
 
 ## Practical Labs
 
@@ -147,7 +147,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Covert Instruments](https://covertinstruments.com/) | 20–30% off most tools plus free gifts | — | Dec 6 |  | Lockpicking and physical entry tools |
 | [ORICO](https://oricotechs.com/pages/black-friday-2026) | 15-20% off NAS and DAS, plus spend-more tiers | — | Dec 7 (11:59 PM PST) |  | Storage enclosures and small NAS units for homelab builds. No code. Cart-tier discounts don't apply to NAS or enclosures. |
 | ~~[System76](https://system76.com/)~~ | ~~Up to $200 off selected models~~ | — | Ended Nov 23 |  | Linux laptops and desktops. US customers only. |
 | ~~[Beelink](https://www.bee-link.com/pages/black-friday-cyber-monday)~~ | ~~Up to 17% off selected mini PCs and bundles~~ | ~~`BF495`~~ | Ended Nov 30 |  | BF495 is $100 off the GTR9 Pro |
@@ -166,6 +165,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[PPE - Doppelgänger RFID Development Board](https://store.physicalexploit.com/products/doppelganger-pcb)~~ | ~~30% off ($60 → $42)~~ | — | Ended Dec 1 | Red / Physical | Wiegand and clock and data capture board for building your own long range or decoy reader. Applies at checkout, no code. · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | ~~[PPE - Doppelgänger Stealth Decoy Readers](https://store.physicalexploit.com/collections/doppelganger-stealth-and-mfas-decoy-readers)~~ | ~~$50 off each Stealth and MFAS decoy reader (from $325 → $275), plus a free one-year ATLAS license~~ | — | Ended Dec 1 | Red / Physical | Battery powered decoy readers that capture cards and PINs, for authorized assessments. Reader variants only. Applies at checkout, no code. One free license per order. · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | ~~[PPE - Paxton P200 Dual Mode Reader](https://store.physicalexploit.com/products/paxton-p200-dual-mode-data-interpreter)~~ | ~~Free one-year ATLAS license ($39 value) with the reader~~ | — | Ended Dec 1 | Red / Physical | One free license per order. No code. · via [@tweathers-sec](https://github.com/tweathers-sec) |
+| ~~[Covert Instruments](https://covertinstruments.com/)~~ | ~~20–30% off most tools plus free gifts~~ | — | Ended Dec 6 |  | Lockpicking and physical entry tools |
 
 ## 3D Printing & Maker
 
@@ -208,7 +208,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [anon.li](https://anon.li/) | 40% off for 12 months | `BLKFRI40` | Dec 6 | Privacy | Email aliasing to keep your real address out of signups. |
 | [Wortell](https://insights.wortell.nl/table-top) | Free facilitated cybersecurity tabletop exercise for organisations | — | Ongoing | Blue | Realistic cyber crisis simulation to assess incident response readiness, with a recommendations report and proof of completion for audit purposes. No code needed, request via the landing page. Limited-time offer, no end date published. |
 | ~~[1Password](https://1password.com/)~~ | ~~50% off Individual annual ($2.99/mo first year); Families $4.49/mo~~ | — | Ended Nov 30 | General | New customers, first year only. 14-day free trial, no card needed. |
 | ~~[DeleteMe](https://joindeleteme.com/)~~ | ~~20% off privacy plans for new members~~ | ~~`BFCM2026`~~ | Ended Nov 30 | Privacy | Data broker removal service. New members only. |
@@ -225,6 +224,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Incogni](https://incogni.com/)~~ | ~~58% off annual plans~~ | ~~`BFCM26`~~ | Ended Dec 4 | Privacy | Data broker removal service. Useful for exec and personal exposure reduction. |
 | ~~[Porkbun](https://porkbun.com/)~~ | ~~Rolling Black Friday deals, new drops Nov 19, 23 and 27~~ | — | Ended Dec 4 | general | Flat pricing with cheap renewals all year. .com not discounted yet; check back after each drop. |
 | ~~[Spaceship](https://www.spaceship.com/)~~ | ~~.com for $3.60 first year~~ | ~~`COM67`~~ | Ended Dec 4 | general | Domain for that project you probably won't start for a while. One per customer, new registrations only. Renews at ~$10.68 + ICANN fee, one of the lowest renewals out there. |
+| ~~[anon.li](https://anon.li/)~~ | ~~40% off for 12 months~~ | ~~`BLKFRI40`~~ | Ended Dec 6 | Privacy | Email aliasing to keep your real address out of signups. |
 
 ## Contribute
 
