@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**21 active deals** of 148 listed
+**15 active deals** of 148 listed
 
-_Last updated: Dec 7, 2026 13:49 PST_
+_Last updated: Dec 8, 2026 12:21 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -75,9 +75,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [CloudBreach](https://cloudbreach.io/blackfriday) | 30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419) | `BlackFriday26` | Dec 7 (23:59 EET) | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
-| [Hexordia](https://learn.hexordia.com/s/store) | 35% off Hexordia classes and class vouchers | `26BF35` | Nov 23 – Dec 7 (11:59 PM ET) | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
-| [Level Effect](https://www.leveleffect.com/pricing) | About 17% off the first year of Adventurer ($243.60) or Guardian ($663.60) | — | Dec 7 | Blue | Vendor advertises 30% off, but that's against monthly billing; against the normal yearly price it's about 17%. Renews at $295 or $805. |
 | [7ASecurity](https://7asecurity.com/) | 50% off self-paced courses | `BFCM50` | Nov 17 – Dec 10 | Red / AppSec | Mobile and web app security training from a pentest firm. |
 | [White Knight Labs](https://whiteknightlabs.com/) 💖 | 50% off Certification Courses and 6/12 month Academy Passes | `WKLBLACKFRIDAY26` | Nov 27 – Dec 18 | Red | Offensive focused training and certifications |
 | [AppSec.training](https://appsec.training) | 50% off | `blackfriday` | Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
@@ -129,25 +126,27 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Altered Security](https://www.alteredsecurity.com/)~~ 💖 | ~~20% off all courses and bootcamps, plus an extra 5% when you buy 2 or more items~~ | — | Ended Dec 6 | Red | Red team, Active Directory and Azure labs and bootcamps. No code needed; use your purchase up to 6 months later. |
 | ~~[Pluralsight](https://www.pluralsight.com/pricing)~~ | ~~60% off the first billing period of new Individual plans (Tech Essentials excluded)~~ | — | Ended Dec 6 | General / Cloud / Dev | Applied in cart, no code. New subscribers only; renews at full price. |
 | ~~[Practical Networking](https://classes.pracnet.net/courses/practical-tls?coupon=BF2026TLS)~~ | ~~Practical TLS: 83% off -- only $50, originally $297~~ | ~~`BF2026TLS`~~ | Ended Dec 6 | Networking / Security | SSL/TLS deep dive including TLS 1.3, PKI, and 40+ OpenSSL/Wireshark labs · via [@erh-git](https://github.com/erh-git) |
+| ~~[CloudBreach](https://cloudbreach.io/blackfriday)~~ | ~~30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419)~~ | ~~`BlackFriday26`~~ | Ended Dec 7 | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
+| ~~[Hexordia](https://learn.hexordia.com/s/store)~~ | ~~35% off Hexordia classes and class vouchers~~ | ~~`26BF35`~~ | Ended Dec 7 | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
+| ~~[Level Effect](https://www.leveleffect.com/pricing)~~ | ~~About 17% off the first year of Adventurer ($243.60) or Guardian ($663.60)~~ | — | Ended Dec 7 | Blue | Vendor advertises 30% off, but that's against monthly billing; against the normal yearly price it's about 17%. Renews at $295 or $805. |
 
 ## Practical Labs
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30) | 30% off one-year membership | `2026BF30` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
-| [LabEx Pro (2 Years)](https://labex.io/checkout?type=4&coupon=2026BF50) | 50% off two-year membership | `2026BF50` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 | ~~[TryHackMe](https://tryhackme.com/black-friday)~~ | ~~40% off annual Premium, annual MAX and certifications~~ | — | Ended Nov 27 | Red / Blue | Auto-applied at checkout for individual accounts; certification bundles and business/education plans excluded, discount covers year one. |
 | ~~[AppSecEngineer](https://www.appsecengineer.com/individuals/pricing)~~ | ~~40% off Pro Plus annual plans and Bootcamps~~ | ~~`LEVELUP40`~~ | Ended Nov 30 | Security / AI | Hands-on AI security labs for securing AI agents and LLM apps, plus AppSec, cloud, Kubernetes and threat modeling tracks. · via [@abhaybhargav](https://github.com/abhaybhargav) |
 | ~~[GenAI Security Lab](https://genaisecuritylab.com/pricing)~~ | ~~40% off the yearly plan and the 4-Month Pass~~ | ~~`BLACKFRIDAY40`~~ | Ended Nov 30 | Security / AI | 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout. |
 | ~~[Iximiuz Labs](https://labs.iximiuz.com/)~~ 💖 | ~~Discounted Lifetime and Annual Subscriptions~~ | — | Ended Nov 30 | General | Browser-based playgrounds for Linux, containers, Kubernetes and networking. |
 | ~~[SecDim](https://secdim.com/pricing)~~ | ~~Professional 35% off ($155.92/yr, was $239.88); Team 25% off ($261/user/yr, was $348)~~ | ~~`APPSECONABUDGET2026`~~<br>~~`APPSECTEAM2026`~~ | Ended Nov 30 | Dev / AppSec | Secure-coding labs. First code is for Professional, second for Team. |
 | ~~[PentesterLab](https://pentesterlab.com/pro)~~ | ~~PRO 27% off, Student and Code Review for $699~~ | — | Ended Dec 2 | Red / Dev | via [@noblevk21](https://github.com/noblevk21) |
+| ~~[LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30)~~ | ~~30% off one-year membership~~ | ~~`2026BF30`~~ | Ended Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
+| ~~[LabEx Pro (2 Years)](https://labex.io/checkout?type=4&coupon=2026BF50)~~ | ~~50% off two-year membership~~ | ~~`2026BF50`~~ | Ended Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 
 ## Hardware
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [ORICO](https://oricotechs.com/pages/black-friday-2026) | 15-20% off NAS and DAS, plus spend-more tiers | — | Dec 7 (11:59 PM PST) |  | Storage enclosures and small NAS units for homelab builds. No code. Cart-tier discounts don't apply to NAS or enclosures. |
 | ~~[System76](https://system76.com/)~~ | ~~Up to $200 off selected models~~ | — | Ended Nov 23 |  | Linux laptops and desktops. US customers only. |
 | ~~[Beelink](https://www.bee-link.com/pages/black-friday-cyber-monday)~~ | ~~Up to 17% off selected mini PCs and bundles~~ | ~~`BF495`~~ | Ended Nov 30 |  | BF495 is $100 off the GTR9 Pro |
 | ~~[GL.iNet](https://www.gl-inet.com/en-us/pages/early-black-friday)~~ | ~~Up to 20% off routers, Comet remote KVMs and travel routers~~ | — | Ended Nov 30 |  | OpenWrt-based routers and remote KVMs. Handy for out-of-band access to lab hardware. |
@@ -166,6 +165,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[PPE - Doppelgänger Stealth Decoy Readers](https://store.physicalexploit.com/collections/doppelganger-stealth-and-mfas-decoy-readers)~~ | ~~$50 off each Stealth and MFAS decoy reader (from $325 → $275), plus a free one-year ATLAS license~~ | — | Ended Dec 1 | Red / Physical | Battery powered decoy readers that capture cards and PINs, for authorized assessments. Reader variants only. Applies at checkout, no code. One free license per order. · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | ~~[PPE - Paxton P200 Dual Mode Reader](https://store.physicalexploit.com/products/paxton-p200-dual-mode-data-interpreter)~~ | ~~Free one-year ATLAS license ($39 value) with the reader~~ | — | Ended Dec 1 | Red / Physical | One free license per order. No code. · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | ~~[Covert Instruments](https://covertinstruments.com/)~~ | ~~20–30% off most tools plus free gifts~~ | — | Ended Dec 6 |  | Lockpicking and physical entry tools |
+| ~~[ORICO](https://oricotechs.com/pages/black-friday-2026)~~ | ~~15-20% off NAS and DAS, plus spend-more tiers~~ | — | Ended Dec 7 |  | Storage enclosures and small NAS units for homelab builds. No code. Cart-tier discounts don't apply to NAS or enclosures. |
 
 ## 3D Printing & Maker
 
