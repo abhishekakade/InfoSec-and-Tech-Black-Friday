@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**14 active deals** of 148 listed
+**13 active deals** of 148 listed
 
-_Last updated: Dec 10, 2026 17:30 PST_
+_Last updated: Dec 11, 2026 17:28 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -75,7 +75,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [7ASecurity](https://7asecurity.com/) | 50% off self-paced courses | `BFCM50` | Nov 17 – Dec 10 | Red / AppSec | Mobile and web app security training from a pentest firm. |
 | [White Knight Labs](https://whiteknightlabs.com/) 💖 | 50% off Certification Courses and 6/12 month Academy Passes | `WKLBLACKFRIDAY26` | Nov 27 – Dec 18 | Red | Offensive focused training and certifications |
 | [AppSec.training](https://appsec.training) | 50% off | `blackfriday` | Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
 | [OffSec](https://portal.offsec.com/checkout/?view=learn-one) 💖 | $550 off Learn One Courses | — | Jan 4, 2027 | Red / Blue / AI | Learn One is a year of access to one course with 2 exam attempts. [OffSec Promo Page](https://learn.offsec.com/level-20-promo). |
@@ -129,6 +128,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[CloudBreach](https://cloudbreach.io/blackfriday)~~ | ~~30% off all courses and plans (Breaching Azure from $349, Breaching AWS from $419)~~ | ~~`BlackFriday26`~~ | Ended Dec 7 | Red / Cloud | Offensive Azure and AWS labs with practical, report-based certs (OASP, OAWSP, OASE). |
 | ~~[Hexordia](https://learn.hexordia.com/s/store)~~ | ~~35% off Hexordia classes and class vouchers~~ | ~~`26BF35`~~ | Ended Dec 7 | Blue | Applies to on-demand and virtual live classes and to class vouchers. |
 | ~~[Level Effect](https://www.leveleffect.com/pricing)~~ | ~~About 17% off the first year of Adventurer ($243.60) or Guardian ($663.60)~~ | — | Ended Dec 7 | Blue | Vendor advertises 30% off, but that's against monthly billing; against the normal yearly price it's about 17%. Renews at $295 or $805. |
+| ~~[7ASecurity](https://7asecurity.com/)~~ | ~~50% off self-paced courses~~ | ~~`BFCM50`~~ | Ended Dec 10 | Red / AppSec | Mobile and web app security training from a pentest firm. |
 
 ## Practical Labs
 
